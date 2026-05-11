@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <link rel="stylesheet" href="src/output.css">
+</head>
+
+<body class="bg-[#cfd0d3]">
+    <div class="container max-w-[1200px] mx-auto py-20">
+        <div class="shop-title text-center flex flex-col gap-2">
+            <h3 class="text-black font-bold text-3xl">Magaza</h3>
+            <p>Premium Mehsullar ve Anliq Endirimler</p>
+        </div>
+        <div class="cards flex flex-col xl:flex-row items-center gap-10 py-10 px-5">
+            <div class="card bg-white w-full text-black p-5 rounded-2xl flex flex-col gap-8">
+                <div class="cardtitle">
+                    <h5 id="product1title" class="font-semibold text-xl">AirPods Max</h5>
+                    <p class="text-[#AEB0B4]">Yüksək keyfiyyətli səs</p>
+                </div>
+                <div class="btn flex items-center justify-between">
+                    <span class="font-bold text-xl">549 AZN</span>
+                    <button onclick="addbasket(1)"
+                        class="text-white bg-black px-5 py-2 rounded-2xl cursor-pointer">Əlavə
+                        Et</button>
+                </div>
+            </div>
+            <div class="card bg-white w-full text-black p-5 rounded-2xl flex flex-col gap-8">
+                <div class="discountitle flex items-start gap-2 justify-between">
+                    <div class="cardtitle">
+                        <h5 id="product2title" class="font-semibold text-xl">Apple Watch</h5>
+                        <p class="text-[#AEB0B4]">Series 9. Midnight</p>
+                    </div>
+                    <span class="text-[#e42e2e] bg-[#ffe7e7] font-bold py-1 px-3 rounded-xl text-sm">-60 AZN
+                        ENDİRİM</span>
+                </div>
+                <div class="btn flex items-center justify-between">
+                    <div class="flex flex-col">
+                        <span class="font-bold text-xl text-[#E55150]">339 AZN</span>
+                        <p class="line-through text-sm text-[#AEB0B4]">399 AZN</p>
+                    </div>
+                    <button onclick="addbasket(2)"
+                        class="text-white bg-black px-5 py-2 rounded-2xl cursor-pointer">Əlavə
+                        Et</button>
+                </div>
+            </div>
+            <div class="card bg-white w-full text-black p-5 rounded-2xl flex flex-col gap-8">
+                <div class="discounttitle flex items-start gap-2 justify-between">
+                    <div class="title">
+                        <h5 id="product3title" class="font-semibold text-xl">MacBook Air</h5>
+                        <p class="text-[#AEB0B4]">M2 Chip, 13-inch</p>
+                    </div>
+                    <span class="text-[#e42e2e] bg-[#ffe7e7] font-bold py-1 px-3 rounded-xl text-sm">-150 AZN
+                        ENDİRİM</span>
+                </div>
+                <div class="btn flex items-center justify-between">
+                    <div class="flex flex-col">
+                        <span class="font-bold text-xl text-[#E55150]">1849 AZN</span>
+                        <p class="line-through text-sm text-[#AEB0B4]">1999 AZN</p>
+                    </div>
+                    <button onclick="addbasket(3)"
+                        class="text-white bg-black px-5 py-2 rounded-2xl cursor-pointer">Əlavə
+                        Et</button>
+                </div>
+            </div>
+        </div>
+        <div class="sebet flex flex-col xl:flex-row items-start gap-10 px-5">
+            <div class="bg-white w-full xl:w-full p-5 rounded-2xl">
+                <div class="sebettitle flex items-center gap-3">
+                    <h4>Sebetiniz</h4>
+                    <div id="count" class="bg-[#cfd0d3] p-2">
+
+                    </div>
+                </div>
+                <div id="products">
+
+                </div>
+            </div>
+            <div class="bg-black w-full p-5 rounded-2xl">
+                <h2 class="text-white text-3xl font-bold">Yekun</h2>
+                <div class="discount flex flex-col gap-8 py-10">
+                    <div class="price flex items-center justify-between">
+                        <p class="text-[#AEB0B4]">Mehsul Meblegi:</p>
+                        <span id="producttotalprice" class="text-white"></span>
+                    </div>
+                    <div class="productdiscount flex items-center justify-between">
+                        <p class="text-[#AEB0B4]">Mehsul Endirimi:</p>
+                        <span id="producttotaldiscount" class="text-[#E55150]"></span>
+                    </div>
+                    <div class="productcouponpercent flex items-center justify-between">
+                        <p class="text-[#AEB0B4]">Kupon Kodu (%):</p>
+                        <input type="number" oninput="calculateTotal()" min="0" max="100" id="producttotalpercent"
+                            class="w-[50px] text-[#AEB0B4] bg-[#111927] rounded-xl border-1 border-white p-1"></input>
+                    </div>
+                    <div class="resultprice flex items-center justify-between py-10">
+                        <p class="text-[#AEB0B4]">Odenilecek Mebleg:</p>
+                        <span id="productresultprice" class="text-white"></span>
+                    </div>
+                    <button class="bg-white text-black cursor-pointer rounded-2xl py-5 text-xl font-bold">Sifarisi
+                        Tamamla</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
